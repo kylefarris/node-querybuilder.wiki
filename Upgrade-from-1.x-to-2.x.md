@@ -1,3 +1,5 @@
+**NOTE** This is coming soon... I'm writing this upgrade doc as I'm developing version 2 so that you can prepare.
+
 With the upgrade from version 1 to version 2, we have some breaking changes that will require you to update your code. The changes are fairly minor:
 
 ## Instantiation Syntax
